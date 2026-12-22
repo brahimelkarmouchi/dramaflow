@@ -1,54 +1,246 @@
-<!doctype html>
-<html lang="fr">
-<meta charset="utf-8">
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="dark">
 <meta name="referrer" content="no-referrer">
-<title>DramaFlow · Confidentialité et assistance | Privacy &amp; Support</title>
+<title>DramaFlow · Confidentialité, conditions et assistance</title>
 <style>
-*{box-sizing:border-box}html{background:#10090c;color:#fff4e8;font:1.04rem/1.6 system-ui,sans-serif;scroll-padding-top:1rem}body{margin:0;background:radial-gradient(ellipse at 92% 0,#481121,transparent 34rem);overflow-wrap:anywhere}main,header,footer{max-width:49rem;margin:auto;padding:1.6rem clamp(1.25rem,5vw,3rem)}header,nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}strong{font-size:1.3rem;letter-spacing:-.04em}strong:before{content:'▶';font-size:.87em;color:#ff796a;margin-right:.56em}nav{justify-content:flex-start;font-size:.94rem}a{color:#ffd593;text-underline-offset:.2em}a:focus-visible{outline:3px solid #fff;outline-offset:3px}article{padding:1rem 0 2rem}h1{font:500 clamp(2.2rem,7vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.035em;margin:.4em 0}h2{font-size:1.32rem;line-height:1.3;margin:1.9em 0 .45em}p{margin:.5rem 0 1rem;color:#f1dfe0}small,footer{color:#ecb99a}aside{background:#311720;border:1px solid #62333b;border-radius:20px;padding:1.2rem 1.4rem;margin:1rem 0 2rem}aside h2{margin-top:0}footer{font-size:.9rem}#en{display:none}#en:target{display:block}#en:target~#fr{display:none}@media print{#en,#en:target~#fr{display:block}nav{display:none}}
-</style>
-<header><strong>DramaFlow</strong><nav aria-label="Langue"><a href="#fr" lang="fr" hreflang="fr">Français</a><a href="#en" lang="en" hreflang="en">English</a></nav></header>
-<main>
-<article id="en" lang="en">
-<small>iPhone &amp; iPad · 21 December 2026</small>
-<h1>Privacy policy</h1>
-<p>DramaFlow works without an account. Brahim EL-KARMOUCHI is the publisher and controller of the data processed by DramaFlow. <a href="#support">Contact support</a> or <a href="mailto:brahim.elkarmouchi@gmail.com">email the publisher</a> about privacy.</p>
-<h2>On your device</h2>
-<p>Your nickname, viewing history, playback positions, saved series, searches, preferences, reports and rewards are kept locally to provide the features you choose. There is no DramaFlow account sync. In Profile → Settings, “Erase viewing data” clears the local profile, searches, reports, favorites and viewing history. It keeps your wallet, missions and downloads. You can also clear the cache. Deleting the app removes its local container. Device backups and secure keychain records may persist separately.</p>
-<h2>Browsing, playback and security</h2>
-<p>To find and play content, the catalog service on Cloudflare handles the language, searches and identifiers of requested series and episodes, and sends relevant queries to Ezvid. Media and subtitle servers receive requests for the files you open. Network providers see technical information such as your IP address. To prevent abuse, DramaFlow uses rate limits and Apple App Attest, which verifies the app installation using cryptographic proofs. These checks serve our legitimate interest in protecting the service.</p>
-<h2>Optional ads and tracking</h2>
-<p>The current version uses Google AdMob test ads. Watching a rewarded video is optional. Google UMP manages privacy choices where applicable. You can accept, decline or manage options in the European message when shown. Revisit Privacy options in Settings when available. Change tracking permission in iOS Settings → Privacy &amp; Security → Tracking. Refusing tracking does not block access to the app.</p>
-<p>Depending on your choices and region, Google and its partners may process IP address, approximate location inferred from IP, device or app identifiers, interactions with ads and diagnostic data for delivery, measurement, fraud prevention and, with the required permission, personalization. The iOS advertising identifier requires tracking permission. See <a href="https://policies.google.com/technologies/partner-sites?hl=en">Google’s partner disclosures</a>.</p>
-<h2>Notifications</h2>
-<p>Daily and resume reminders run on your device. If you opt into remote alerts, Apple Push Notification service and Firebase Cloud Messaging process registration identifiers and topics, which may include the series you follow. You can turn these off in Profile → Notifications, and change permission in iOS Settings.</p>
-<h2>Retention and your rights</h2>
-<p>Local data remains until you clear it, remove the app or the cache expires. We use support emails to respond to you and keep them only as needed to resolve your request or meet legal obligations. Technical providers may process data outside your country under their own retention rules and applicable transfer safeguards. See <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>. GitHub Pages hosts this site and logs IP addresses for security. This page uses no analytics scripts.</p>
-<p>Where applicable, you may withdraw consent, request access, correction, erasure, restriction or portability, object to processing or complain to your local data protection authority. Contact the publisher by email below. We cannot retrieve a library stored only on your phone.</p>
+:root{color-scheme:dark;--cream:#fff2dc;--sand:#d5c1ba;--amber:#ffd48d;--edge:#f3be8a38}
+*{box-sizing:border-box}html{background:#10090c;color:var(--cream);font:106%/1.65 system-ui,-apple-system,sans-serif;scroll-padding-top:1.2rem}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 75% 42rem at 92% -6%,#6b1629,transparent),linear-gradient(146deg,#200b11,#10090c 50rem)}
+.wrap{max-width:62rem;margin:auto;padding:clamp(1rem,4vw,3rem)}
+header{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.brand{font:italic 600 1.95rem Georgia,serif;letter-spacing:-.04em}
+.brand b{color:#ff8966;font:700 1.4rem system-ui;vertical-align:0.1em;margin-inline-end:.25em}
+time,.meta{font-size:.87rem;font-variant-numeric:tabular-nums;color:var(--sand)}
+nav{display:flex;gap:.45rem 1rem;flex-wrap:wrap;margin:1.35rem 0;align-items:center}
+nav a,.mail{display:inline-flex;min-height:44px;align-items:center}
+.lang{border-block:1px solid var(--edge);padding:.5rem 0;font-size:.92rem}
+.lang a{color:var(--cream);text-decoration:none;padding-inline:.15rem}
+.lang a:hover,.lang a:focus-visible{color:var(--amber);text-decoration:underline}
+a{color:var(--amber);text-underline-offset:.2em;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #ff8861;outline-offset:4px;border-radius:.2rem}
+p{margin:.5rem 0 1.1rem;max-width:72ch;overflow-wrap:anywhere}
+article{padding-block:.3rem}
+section{padding:clamp(1.05rem,3.8vw,2.4rem);background:linear-gradient(135deg,#35151ed9,#1c1015);border:1px solid var(--edge);border-radius:1.4rem;margin-bottom:1.6rem}
+h1,h2,h3{line-height:1.2;text-wrap:balance;overflow-wrap:anywhere}
+h1,h2{font:600 clamp(1.95rem,5.6vw,3.45rem)/1.12 Georgia,serif;letter-spacing:-.028em;margin:0 0 1rem}
+h3{margin:1.65rem 0 .45rem;font-size:1.08rem;color:var(--amber)}
+[dir=rtl]{line-height:1.95}[dir=rtl] :is(h1,h2,h3){font-family:system-ui,sans-serif;letter-spacing:normal;line-height:1.55}
+address{font-style:normal;padding-top:1rem;margin-top:1.5rem;border-top:1px solid var(--edge);max-width:100%}
+.mail{direction:ltr;display:inline-block;padding-block:.5rem;max-width:100%}
+.mailaction{display:inline-block;padding:.65rem 1.08rem;border-radius:1.5rem;background:#ff9775;color:#2d0b10;font-weight:700;text-decoration:none}
+footer{padding:1rem 0;color:var(--sand);font-size:.9rem}
+@supports selector(body:has(:target)){
+ article{display:none}
+ body:not(:has(article:target,article :target)) article[lang=fr],article:target,article:has(:target){display:block}
+}
+@media print{html,body,section{background:white;color:black}header,nav,footer{display:none}section{border:0;padding:0}a,h3{color:black}h3{break-after:avoid}}
+</style></head><body><div class="wrap">
+<header><div class="brand"><b aria-hidden="true">▶</b> DramaFlow</div>
+<div class="meta">iPhone &amp; iPad · <time datetime="2026-12-22">2026-12-22</time></div></header>
+<nav class="lang" aria-label="Langues">
+<a lang="fr" hreflang="fr" href="#fr">Français</a>
+<a lang="en" hreflang="en" href="#en">English</a>
+<a lang="es" hreflang="es" href="#es">Español</a>
+<a lang="pt" hreflang="pt" href="#pt">Português</a>
+<a lang="it" hreflang="it" href="#it">Italiano</a>
+<a lang="de" hreflang="de" href="#de">Deutsch</a>
+<a lang="ar" hreflang="ar" href="#ar">العربية</a>
+</nav><main>
+<article lang="fr" dir="ltr" id="fr"><nav>
+<a href="#fr">Politique de confidentialité</a>
+<a href="#fr-terms">Conditions d’utilisation</a>
+<a href="#fr-help">Assistance</a>
+</nav>
+<section>
+<h1>Politique de confidentialité</h1><p>DramaFlow fonctionne sans compte. Brahim EL-KARMOUCHI est responsable du traitement. Pour toute question ou demande concernant tes données, utilise l’adresse ci-dessous.</p>
+<h3>Sur ton appareil</h3><p>Ton profil, ton historique, tes favoris, tes recherches récentes, tes signalements et tes récompenses restent sur cet appareil. Dans Profil → Réglages, « Effacer les données de visionnage » supprime le profil local et les données de visionnage, y compris les favoris, recherches et signalements. Le portefeuille, les déblocages, les missions et les téléchargements sont conservés. Le cache se vide séparément. La suppression de l’app efface son espace local. Des sauvegardes et des éléments du trousseau peuvent subsister.</p>
+<h3>Catalogue et lecture</h3><p>Pour répondre à tes demandes, Cloudflare traite la langue, les recherches et les identifiants des séries et épisodes. Les requêtes utiles sont transmises à Ezvid pour FreeReels et NetShort. Les serveurs d’images, de vidéos et de sous-titres reçoivent les demandes de fichiers et ton adresse IP. Sans connexion, ces contenus peuvent être indisponibles. Pour protéger le service contre les abus, nous limitons les requêtes et utilisons des preuves d’intégrité de l’app avec Apple App Attest sur les appareils compatibles.</p>
+<h3>Publicité et choix</h3><p>Cette version utilise les annonces de test Google AdMob. Selon tes choix et ta région, Google et ses partenaires peuvent traiter l’adresse IP, une localisation approximative, des identifiants, les interactions publicitaires et des diagnostics pour afficher, mesurer et sécuriser les annonces. Le suivi et la personnalisation nécessitent les autorisations applicables. Tu peux accepter, refuser ou personnaliser tes choix dans le formulaire Google lorsqu’il apparaît. Pour les revoir, ouvre les options de confidentialité si disponibles. Le suivi se règle aussi dans Réglages iOS → Confidentialité et sécurité → Suivi. Refuser ne bloque pas l’app.</p>
+<h3>Notifications facultatives</h3><p>Les rappels quotidiens et de reprise sont locaux. Si tu actives les alertes distantes, Apple et Firebase Cloud Messaging traitent des jetons, un identifiant d’installation, des données techniques et les thèmes choisis, qui peuvent inclure des séries favorites. Désactive-les dans Profil → Notifications. La désinscription des alertes n’efface pas immédiatement l’identifiant Firebase.</p>
+<h3>Conservation et prestataires</h3><p>Nous utilisons tes données pour fournir les fonctions demandées, protéger le service par intérêt légitime et respecter tes choix de consentement. Nous conservons les e-mails d’assistance le temps nécessaire au traitement et aux obligations légales. GitHub Pages journalise les adresses IP pour sécuriser le site. Les prestataires appliquent leurs propres durées de conservation et peuvent traiter des données hors de ton pays. Contacte-nous pour connaître les garanties de transfert applicables.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>Tes droits</h3><p>Selon la loi applicable, tu peux retirer ton consentement, demander l’accès, la rectification, l’effacement, la limitation ou la portabilité, t’opposer au traitement et saisir l’autorité de protection des données. Nous ne pouvons pas récupérer à distance une bibliothèque conservée uniquement sur ton téléphone.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="fr-terms">
+<h2>Conditions d’utilisation</h2><p>DramaFlow s’adresse aux adolescents et aux adultes. Respecte les limites d’âge applicables à chaque contenu. Si tu es mineur, demande l’accord de ton représentant légal lorsque c’est nécessaire. Ces conditions complètent la licence applicable de l’app et préservent tes droits légaux.</p>
+<h3>Usage personnel</h3><p>Regarde uniquement les contenus auxquels tu es autorisé à accéder, à titre privé. Respecte les droits des titulaires. Ne contourne pas les restrictions et ne copie, redistribue ou diffuse pas les vidéos sans autorisation. La disponibilité varie selon la série, le pays et le fournisseur.</p>
+<h3>Épisodes et pièces</h3><p>Les épisodes 1 à 5 sont gratuits si le fournisseur les autorise. Pour chaque épisode suivant disponible, confirme une dépense de 10 pièces ou regarde une vidéo validée par Google. Une vidéo de déblocage donne accès à l’épisode sans crédit de pièces. Une vidéo de récompense donne 5 pièces. Une interruption avant validation ne donne rien. Les pièces ne sont ni transférables ni convertibles en argent.</p>
+<h3>Accès et modifications</h3><p>Un déblocage est enregistré une seule fois sur cet appareil et reste soumis à la disponibilité du contenu. Aucun paiement ne peut lever le refus d’un fournisseur. La suppression de l’app ou un changement d’appareil peut entraîner la perte des pièces et des déblocages. Les évolutions de ces conditions seront indiquées ici avec leur date.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="fr-help">
+<div id="support"></div>
+<h2>Assistance</h2><p>Pour obtenir de l’aide, écris à l’éditeur. Indique la version d’iOS, le modèle et, si nécessaire, la série et le numéro d’épisode. Ne communique ni mot de passe, ni code, ni lien vidéo.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Écrire à l’assistance</a>
+<h3>Problème de lecture ou de récompense</h3><p>Vérifie ta connexion et rouvre l’épisode. Si le fournisseur le bloque, choisis un autre épisode. Si une récompense manque, consulte les transactions du portefeuille avant de réessayer et indique l’heure du problème. Ne dépense pas de nouvelles pièces pour le même épisode.</p>
+<h3>Signaler un problème</h3><p>Un signalement enregistré reste sur l’appareil. Pour nous le transmettre, ouvre « Mes signalements » et partage-le par e-mail avec l’éditeur. Tu peux aussi signaler une publicité inadaptée, un contenu sensible ou une atteinte à des droits en décrivant le problème.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
 </article>
-<article id="fr">
-<small>iPhone et iPad · 21 décembre 2026</small>
-<h1>Politique de confidentialité</h1>
-<p>DramaFlow fonctionne sans compte. Brahim EL-KARMOUCHI édite l’application et est responsable des traitements effectués par DramaFlow. Vous pouvez <a href="#support">contacter l’assistance</a> ou <a href="mailto:brahim.elkarmouchi@gmail.com">écrire à l’éditeur</a> pour toute question sur vos données.</p>
-<h2>Sur votre appareil</h2>
-<p>Votre pseudonyme, votre historique, vos positions de lecture, vos favoris, vos recherches, vos préférences, vos signalements et vos récompenses sont enregistrés localement pour les fonctions que vous utilisez. Il n’y a pas de synchronisation de compte DramaFlow. Dans Profil → Réglages, l’effacement des données de visionnage supprime les modifications du profil, les recherches, les signalements, les favoris et l’historique. Il conserve le portefeuille, les missions et les téléchargements. Vous pouvez aussi vider le cache. Supprimer l’app efface son espace local. Les sauvegardes de l’appareil et des éléments sécurisés du trousseau peuvent subsister séparément.</p>
-<h2>Catalogue, lecture et sécurité</h2>
-<p>Pour rechercher et lire les titres demandés, le service de catalogue hébergé par Cloudflare traite la langue, les recherches et les identifiants des séries et épisodes consultés. Il transmet les requêtes nécessaires à Ezvid. Les serveurs d’images, de vidéos et de sous-titres reçoivent les demandes de fichiers. Les prestataires réseau reçoivent des informations techniques comme votre adresse IP. Pour prévenir les abus, DramaFlow limite la fréquence des requêtes et utilise Apple App Attest pour vérifier l’installation au moyen de preuves cryptographiques. Ces contrôles répondent à notre intérêt légitime de protéger le service.</p>
-<h2>Publicité et suivi facultatifs</h2>
-<p>La version actuelle utilise des annonces de test Google AdMob. Vous choisissez de regarder ou non une vidéo récompensée. Google UMP gère les préférences lorsque nécessaire. Lorsque le message européen apparaît, vous pouvez accepter, refuser ou personnaliser vos choix. Vous pouvez les modifier dans les options de confidentialité des réglages lorsqu’elles sont disponibles. Le suivi se règle aussi dans Réglages iOS → Confidentialité et sécurité → Suivi. Refuser le suivi ne bloque pas l’application.</p>
-<p>Selon vos choix et votre région, Google et ses partenaires peuvent traiter l’adresse IP, la zone géographique approximative déduite de celle-ci, des identifiants de l’appareil ou de l’app, les interactions publicitaires et des diagnostics pour diffuser les annonces, mesurer leurs performances, prévenir la fraude et, avec les autorisations requises, personnaliser la publicité. L’identifiant publicitaire iOS nécessite l’autorisation de suivi. Consultez les <a href="https://policies.google.com/technologies/partner-sites?hl=fr">informations de Google sur ses partenaires</a>.</p>
-<h2>Notifications</h2>
-<p>Les rappels quotidiens et de reprise fonctionnent sur votre appareil. Si vous activez les alertes distantes, Apple Push Notification service et Firebase Cloud Messaging traitent des identifiants d’enregistrement et des thèmes qui peuvent correspondre aux séries suivies. Vous pouvez désactiver ces alertes depuis Profil → Notifications et modifier l’autorisation dans les réglages iOS.</p>
-<h2>Conservation et exercice des droits</h2>
-<p>Les données locales restent sur l’appareil jusqu’à leur effacement, la suppression de l’app ou l’expiration du cache. Les courriels d’assistance servent à répondre à vos demandes. Nous les conservons le temps nécessaire au traitement de la demande et au respect des obligations légales. Des prestataires techniques peuvent traiter des données hors de votre pays, selon leurs durées de conservation et les garanties de transfert applicables. Consultez les politiques de <a href="https://firebase.google.com/support/privacy">Firebase</a>, <a href="https://www.apple.com/legal/privacy/">Apple</a>, <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> et <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>. GitHub Pages héberge ce site et journalise les adresses IP pour la sécurité. Cette page ne contient aucun script de mesure d’audience.</p>
-<p>Selon la réglementation applicable, vous pouvez retirer votre consentement, demander l’accès à vos données, leur rectification, leur effacement, leur limitation ou leur portabilité, vous opposer à leur traitement ou déposer une réclamation auprès de l’autorité compétente. Écrivez à l’éditeur ci-dessous. Il ne peut pas consulter une bibliothèque stockée uniquement sur votre téléphone.</p>
+<article lang="en" dir="ltr" id="en"><nav>
+<a href="#en">Privacy policy</a>
+<a href="#en-terms">Terms of use</a>
+<a href="#en-help">Support</a>
+</nav>
+<section>
+<h1>Privacy policy</h1><p>DramaFlow works without an account. Brahim EL-KARMOUCHI is the data controller. Use the address below for privacy questions and requests.</p>
+<h3>On this device</h3><p>Your profile, history, favorites, recent searches, reports and rewards stay on this device. In Profile → Settings, “Erase viewing data” clears the local profile and viewing data, including favorites, searches and reports. The wallet, unlocks, missions and downloads are kept. Clear the cache separately. Deleting the app removes its local container. Backups and keychain items may remain.</p>
+<h3>Catalog and playback</h3><p>To respond to your requests, Cloudflare processes language, searches and series and episode identifiers. Relevant queries go to Ezvid for FreeReels and NetShort. Image, video and subtitle servers receive file requests and your IP address. Content may be unavailable offline. To protect the service against abuse, we limit requests and use Apple App Attest to verify app integrity on supported devices.</p>
+<h3>Ads and choices</h3><p>This version uses Google AdMob test ads. Depending on your choices and region, Google and its partners may process IP address, approximate location, identifiers, ad interactions and diagnostics to deliver, measure and protect ads. Tracking and personalization require applicable permissions. Accept, decline or customize choices on the Google form when shown. Revisit Privacy options when available. Change tracking in iOS Settings → Privacy &amp; Security → Tracking. Refusing tracking does not block the app.</p>
+<h3>Optional notifications</h3><p>Daily and resume reminders are local. When you enable remote alerts, Apple and Firebase Cloud Messaging process tokens, an installation identifier, technical information and selected topics, which may include favorite series. Turn these off in Profile → Notifications. Unregistering for alerts does not immediately delete the Firebase identifier.</p>
+<h3>Retention and providers</h3><p>We process data to provide requested services, protect them in our legitimate interest and honor consent choices. We keep support emails only as long as needed to handle the request and meet legal obligations. GitHub Pages logs IP addresses to protect this site. Providers apply their own retention periods and may process data outside your country. Contact us for details of applicable transfer safeguards.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>Your rights</h3><p>Where applicable, you may withdraw consent, request access, correction, erasure, restriction or portability, object to processing and complain to a data protection authority. We cannot retrieve a library stored only on your phone.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="en-terms">
+<h2>Terms of use</h2><p>DramaFlow is for teenagers and adults. Respect age restrictions for each title. Minors should obtain a parent’s or guardian’s permission where required. These terms supplement the applicable app license and preserve your statutory rights.</p>
+<h3>Personal use</h3><p>Watch only content you may access and only for private use. Respect the rights of content owners. Do not bypass restrictions or copy, redistribute or broadcast videos without authorization. Availability varies by title, country and provider.</p>
+<h3>Episodes and coins</h3><p>Episodes 1 to 5 are free when available from the provider. For each later available episode, confirm spending 10 coins or watch a video validated by Google. An unlock video grants the episode without adding coins. A reward video grants 5 coins. Leaving before validation earns nothing. Coins cannot be transferred or exchanged for cash.</p>
+<h3>Access and changes</h3><p>An unlock is saved once on this device and remains subject to content availability. Payment cannot override provider restrictions. Deleting the app or changing devices may cause the loss of coins and unlocks. Changes to these terms will be dated and posted here.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="en-help">
+<h2>Support</h2><p>Email the publisher for help. Include your iOS version, device model and, if relevant, series and episode number. Never send passwords, codes or video links.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Email support</a>
+<h3>Playback or reward issue</h3><p>Check your connection and reopen the episode. If the provider blocks it, choose another episode. For missing rewards, check wallet transactions before retrying and include the time of the issue. Do not spend more coins on the same episode.</p>
+<h3>Report an issue</h3><p>Saved reports stay on the device. To send one, open “My reports” and share it with the publisher by email. You can also describe an inappropriate ad, sensitive content or a rights concern.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
 </article>
-<aside id="support">
-<h2>Assistance · Support</h2>
-<p>Pour signaler un problème, précisez le modèle de l’appareil, la version d’iOS et, si nécessaire, le titre et le numéro de l’épisode. Ne joignez aucun mot de passe, code ni lien vidéo.</p>
-<p lang="en">For playback help, include your device model, iOS version and, if relevant, the title and episode number. Never send passwords, codes or video links.</p>
-<p>Brahim EL-KARMOUCHI<br><a href="mailto:brahim.elkarmouchi@gmail.com?subject=DramaFlow">brahim.elkarmouchi@gmail.com</a></p>
-</aside>
-</main><footer>© 2026 DramaFlow · <a href="#fr">Confidentialité</a> · <a href="#en">Privacy</a></footer>
-</html>
+<article lang="es" dir="ltr" id="es"><nav>
+<a href="#es">Política de privacidad</a>
+<a href="#es-terms">Condiciones de uso</a>
+<a href="#es-help">Asistencia</a>
+</nav>
+<section>
+<h1>Política de privacidad</h1><p>DramaFlow funciona sin cuenta. Brahim EL-KARMOUCHI es el responsable del tratamiento. Para cualquier consulta o solicitud sobre tus datos, utiliza la dirección indicada abajo.</p>
+<h3>En este dispositivo</h3><p>Tu perfil, historial, favoritos, búsquedas recientes, informes y recompensas se guardan en este dispositivo. En Perfil → Ajustes, «Borrar datos de visualización» elimina el perfil local y los datos de visualización, incluidos favoritos, búsquedas e informes. Se conservan la cartera, los desbloqueos, las misiones y las descargas. La caché se borra aparte. Eliminar la app borra su espacio local. Pueden quedar copias de seguridad y elementos del llavero.</p>
+<h3>Catálogo y reproducción</h3><p>Para atender tus solicitudes, Cloudflare procesa el idioma, las búsquedas y los identificadores de series y episodios. Las consultas pertinentes se envían a Ezvid para FreeReels y NetShort. Los servidores de imágenes, vídeos y subtítulos reciben las solicitudes de archivos y tu dirección IP. Sin conexión, el contenido puede no estar disponible. Para prevenir abusos, limitamos las solicitudes y usamos Apple App Attest para comprobar la integridad de la app en dispositivos compatibles.</p>
+<h3>Publicidad y preferencias</h3><p>Esta versión utiliza anuncios de prueba de Google AdMob. Según tu región y tus elecciones, Google y sus socios pueden tratar la dirección IP, la ubicación aproximada, identificadores, interacciones con anuncios y datos de diagnóstico para mostrar, medir y proteger los anuncios. El rastreo y la personalización requieren los permisos correspondientes. Puedes aceptar, rechazar o personalizar tus opciones en el formulario de Google cuando aparezca. Revísalas en Opciones de privacidad si está disponible. Ajusta el rastreo en Ajustes de iOS → Privacidad y seguridad → Rastreo. Rechazarlo no bloquea la app.</p>
+<h3>Notificaciones opcionales</h3><p>Los recordatorios diarios y de reanudación son locales. Si activas alertas remotas, Apple y Firebase Cloud Messaging procesan tokens, un identificador de instalación, datos técnicos y los temas elegidos, que pueden incluir series favoritas. Desactívalas en Perfil → Notificaciones. Dar de baja las alertas no elimina inmediatamente el identificador de Firebase.</p>
+<h3>Conservación y proveedores</h3><p>Tratamos los datos para prestar los servicios solicitados, protegerlos por interés legítimo y respetar tus decisiones de consentimiento. Guardamos los correos de asistencia solo mientras sean necesarios para responder y cumplir obligaciones legales. GitHub Pages registra direcciones IP para proteger el sitio. Los proveedores aplican sus propios plazos y pueden tratar datos fuera de tu país. Puedes pedirnos detalles de las garantías aplicables a las transferencias.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>Tus derechos</h3><p>Según la legislación aplicable, puedes retirar tu consentimiento, solicitar acceso, rectificación, supresión, limitación o portabilidad, oponerte al tratamiento y reclamar ante una autoridad de protección de datos. No podemos recuperar una biblioteca almacenada únicamente en tu teléfono.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="es-terms">
+<h2>Condiciones de uso</h2><p>DramaFlow está dirigida a adolescentes y adultos. Respeta las restricciones de edad de cada título. Si eres menor, pide permiso a tu representante legal cuando sea necesario. Estas condiciones complementan la licencia aplicable y respetan tus derechos legales.</p>
+<h3>Uso personal</h3><p>Ve únicamente contenidos a los que tengas acceso autorizado, para uso privado. Respeta los derechos de sus titulares. No eludas restricciones ni copies, redistribuyas o difundas vídeos sin autorización. La disponibilidad varía según el título, el país y el proveedor.</p>
+<h3>Episodios y monedas</h3><p>Los episodios 1 a 5 son gratuitos si el proveedor los permite. Para cada episodio posterior disponible, confirma el gasto de 10 monedas o mira un vídeo validado por Google. Un vídeo de desbloqueo da acceso al episodio sin añadir monedas. Un vídeo de recompensa otorga 5 monedas. Salir antes de la validación no da recompensa. Las monedas no se pueden transferir ni canjear por dinero.</p>
+<h3>Acceso y cambios</h3><p>Cada desbloqueo se guarda una vez en este dispositivo y depende de la disponibilidad del contenido. Pagar no anula los límites del proveedor. Al eliminar la app o cambiar de dispositivo puedes perder monedas y desbloqueos. Publicaremos aquí los cambios de estas condiciones con su fecha.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="es-help">
+<h2>Asistencia</h2><p>Escribe al editor para pedir ayuda. Indica la versión de iOS, el modelo y, si procede, la serie y el número de episodio. No envíes contraseñas, códigos ni enlaces de vídeo.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Escribir a asistencia</a>
+<h3>Problemas de reproducción o recompensa</h3><p>Comprueba la conexión y vuelve a abrir el episodio. Si el proveedor lo bloquea, elige otro. Si falta una recompensa, revisa las transacciones de la cartera antes de reintentar e indica la hora del problema. No gastes más monedas en el mismo episodio.</p>
+<h3>Informar de un problema</h3><p>Los informes guardados permanecen en el dispositivo. Para enviar uno, abre «Mis informes» y compártelo con el editor por correo electrónico. También puedes comunicar un anuncio inadecuado, un contenido sensible o una infracción de derechos.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+</article>
+<article lang="pt" dir="ltr" id="pt"><nav>
+<a href="#pt">Política de privacidade</a>
+<a href="#pt-terms">Termos de utilização</a>
+<a href="#pt-help">Apoio</a>
+</nav>
+<section>
+<h1>Política de privacidade</h1><p>O DramaFlow funciona sem conta. Brahim EL-KARMOUCHI é o responsável pelo tratamento. Para questões ou pedidos relativos aos teus dados, usa o endereço abaixo.</p>
+<h3>Neste dispositivo</h3><p>O perfil, o histórico, os favoritos, as pesquisas recentes, os relatos e as recompensas ficam neste dispositivo. Em Perfil → Configurações, «Apagar dados de visualização» elimina o perfil local e os dados de visualização, incluindo favoritos, pesquisas e relatos. Mantém a carteira, os desbloqueios, as missões e as descargas. Limpa a cache em separado. Apagar a app remove o espaço local. Podem permanecer cópias de segurança e itens do porta-chaves.</p>
+<h3>Catálogo e reprodução</h3><p>Para responder aos pedidos, a Cloudflare trata o idioma, as pesquisas e os identificadores das séries e dos episódios. Os pedidos relevantes seguem para a Ezvid para consultar a FreeReels e a NetShort. Os servidores de imagens, vídeos e legendas recebem os pedidos de ficheiros e o endereço IP. Sem ligação, o conteúdo pode estar indisponível. Para prevenir abusos, limitamos os pedidos e usamos o Apple App Attest para verificar a integridade da app nos dispositivos compatíveis.</p>
+<h3>Publicidade e escolhas</h3><p>Esta versão usa anúncios de teste do Google AdMob. Consoante a região e as tuas escolhas, a Google e os seus parceiros podem tratar o endereço IP, a localização aproximada, identificadores, interações com anúncios e dados de diagnóstico para apresentar, medir e proteger os anúncios. O seguimento e a personalização exigem as permissões aplicáveis. Podes aceitar, recusar ou personalizar as opções no formulário da Google quando aparecer. Revê as Opções de privacidade quando disponíveis. Gere o seguimento em Definições do iOS → Privacidade e segurança → Seguimento. A recusa não bloqueia a app.</p>
+<h3>Notificações opcionais</h3><p>Os lembretes diários e de retoma são locais. Se ativares alertas remotos, a Apple e o Firebase Cloud Messaging tratam tokens, um identificador de instalação, dados técnicos e os tópicos escolhidos, que podem incluir séries favoritas. Desativa-os em Perfil → Notificações. O cancelamento dos alertas não elimina de imediato o identificador do Firebase.</p>
+<h3>Conservação e prestadores</h3><p>Tratamos dados para fornecer os serviços solicitados, protegê-los por interesse legítimo e respeitar as tuas escolhas de consentimento. Guardamos as mensagens de apoio enquanto forem necessárias para responder e cumprir obrigações legais. O GitHub Pages regista endereços IP para proteger o site. Os prestadores aplicam os seus próprios prazos e podem tratar dados fora do teu país. Contacta-nos para saber quais as garantias aplicáveis às transferências.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>Os teus direitos</h3><p>Consoante a lei aplicável, podes retirar o consentimento, pedir acesso, retificação, apagamento, limitação ou portabilidade, opor-te ao tratamento e apresentar uma reclamação à autoridade de proteção de dados. Não podemos recuperar uma biblioteca guardada apenas no teu telefone.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="pt-terms">
+<h2>Termos de utilização</h2><p>O DramaFlow destina-se a adolescentes e adultos. Respeita as restrições de idade de cada título. Se fores menor, pede autorização ao teu representante legal quando necessário. Estes termos complementam a licença aplicável e preservam os teus direitos legais.</p>
+<h3>Uso pessoal</h3><p>Vê apenas conteúdos aos quais tenhas acesso autorizado, para uso privado. Respeita os direitos dos titulares. Não contornes restrições nem copies, redistribuas ou transmitas vídeos sem autorização. A disponibilidade varia por título, país e fornecedor.</p>
+<h3>Episódios e moedas</h3><p>Os episódios 1 a 5 são gratuitos se o fornecedor os permitir. Para cada episódio seguinte disponível, confirma o gasto de 10 moedas ou vê um vídeo validado pela Google. O vídeo de desbloqueio dá acesso ao episódio sem adicionar moedas. Um vídeo de recompensa dá 5 moedas. Sair antes da validação não dá recompensa. As moedas não são transferíveis nem convertíveis em dinheiro.</p>
+<h3>Acesso e alterações</h3><p>Cada desbloqueio é guardado uma vez neste dispositivo e depende da disponibilidade do conteúdo. Um pagamento não anula restrições do fornecedor. Apagar a app ou mudar de dispositivo pode causar a perda de moedas e desbloqueios. As alterações a estes termos serão datadas e publicadas aqui.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="pt-help">
+<h2>Apoio</h2><p>Para obter ajuda, escreve ao editor. Indica a versão do iOS, o modelo e, se necessário, a série e o número do episódio. Nunca envies palavras-passe, códigos nem ligações para vídeos.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Enviar e-mail ao apoio</a>
+<h3>Problemas de reprodução ou recompensa</h3><p>Verifica a ligação e volta a abrir o episódio. Se o fornecedor o bloquear, escolhe outro. Se faltar uma recompensa, consulta as transações da carteira antes de tentar novamente e indica a hora do problema. Não gastes mais moedas no mesmo episódio.</p>
+<h3>Comunicar um problema</h3><p>Os relatos guardados ficam no dispositivo. Para enviar um, abre «Meus relatos» e partilha-o com o editor por e-mail. Também podes comunicar um anúncio inadequado, conteúdo sensível ou uma violação de direitos.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+</article>
+<article lang="it" dir="ltr" id="it"><nav>
+<a href="#it">Informativa sulla privacy</a>
+<a href="#it-terms">Condizioni d’uso</a>
+<a href="#it-help">Assistenza</a>
+</nav>
+<section>
+<h1>Informativa sulla privacy</h1><p>DramaFlow funziona senza account. Il titolare del trattamento è Brahim EL-KARMOUCHI. Per domande o richieste sui tuoi dati, usa l’indirizzo qui sotto.</p>
+<h3>Su questo dispositivo</h3><p>Profilo, cronologia, preferiti, ricerche recenti, segnalazioni e premi restano sul dispositivo. In Profilo → Impostazioni, «Cancella dati di visione» elimina il profilo locale e i dati di visione, inclusi preferiti, ricerche e segnalazioni. Sono conservati portafoglio, sblocchi, missioni e download. Svuota la cache separatamente. Eliminando l’app si rimuove il suo spazio locale. Possono restare backup ed elementi del portachiavi.</p>
+<h3>Catalogo e riproduzione</h3><p>Per rispondere alle richieste, Cloudflare tratta lingua, ricerche e identificativi di serie ed episodi. Le richieste pertinenti vengono inoltrate a Ezvid per FreeReels e NetShort. I server di immagini, video e sottotitoli ricevono le richieste dei file e il tuo indirizzo IP. Senza connessione i contenuti potrebbero non essere disponibili. Per prevenire abusi limitiamo le richieste e usiamo Apple App Attest per verificare l’integrità dell’app sui dispositivi compatibili.</p>
+<h3>Pubblicità e scelte</h3><p>Questa versione usa annunci di prova di Google AdMob. In base alle tue scelte e alla regione, Google e i suoi partner possono trattare indirizzo IP, posizione approssimativa, identificativi, interazioni con gli annunci e dati diagnostici per fornire, misurare e proteggere gli annunci. Tracciamento e personalizzazione richiedono le autorizzazioni applicabili. Puoi accettare, rifiutare o personalizzare le scelte nel modulo Google quando appare. Rivedile in Opzioni privacy, se disponibile. Gestisci il tracciamento in Impostazioni iOS → Privacy e sicurezza → Tracciamento. Il rifiuto non blocca l’app.</p>
+<h3>Notifiche facoltative</h3><p>I promemoria quotidiani e di ripresa sono locali. Se attivi gli avvisi remoti, Apple e Firebase Cloud Messaging trattano token, un identificativo di installazione, dati tecnici e gli argomenti scelti, che possono includere le serie preferite. Disattivali in Profilo → Notifiche. La disattivazione non elimina subito l’identificativo Firebase.</p>
+<h3>Conservazione e fornitori</h3><p>Trattiamo i dati per fornire i servizi richiesti, proteggerli per legittimo interesse e rispettare le tue scelte di consenso. Conserviamo le e-mail di assistenza per il tempo necessario a rispondere e rispettare gli obblighi di legge. GitHub Pages registra gli indirizzi IP per proteggere il sito. I fornitori applicano i propri tempi di conservazione e possono trattare dati fuori dal tuo paese. Contattaci per conoscere le garanzie applicabili ai trasferimenti.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>I tuoi diritti</h3><p>In base alla legge applicabile puoi revocare il consenso, richiedere accesso, rettifica, cancellazione, limitazione o portabilità, opporti al trattamento e presentare un reclamo all’autorità di protezione dei dati. Non possiamo recuperare una raccolta memorizzata solo sul tuo telefono.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="it-terms">
+<h2>Condizioni d’uso</h2><p>DramaFlow si rivolge ad adolescenti e adulti. Rispetta i limiti di età di ogni titolo. Se sei minorenne, chiedi l’autorizzazione del tuo rappresentante legale quando necessario. Queste condizioni integrano la licenza applicabile e preservano i tuoi diritti di legge.</p>
+<h3>Uso personale</h3><p>Guarda solo contenuti a cui sei autorizzato ad accedere e solo per uso privato. Rispetta i diritti dei titolari. Non aggirare le restrizioni e non copiare, ridistribuire o trasmettere video senza autorizzazione. La disponibilità varia in base a titolo, paese e fornitore.</p>
+<h3>Episodi e monete</h3><p>Gli episodi da 1 a 5 sono gratuiti se il fornitore lo consente. Per ogni episodio successivo disponibile, conferma la spesa di 10 monete o guarda un video convalidato da Google. Un video di sblocco dà accesso all’episodio senza aggiungere monete. Un video premio assegna 5 monete. Uscire prima della convalida non dà premi. Le monete non sono trasferibili né convertibili in denaro.</p>
+<h3>Accesso e modifiche</h3><p>Ogni sblocco è salvato una sola volta sul dispositivo e dipende dalla disponibilità del contenuto. Pagare non annulla le restrizioni del fornitore. Eliminando l’app o cambiando dispositivo potresti perdere monete e sblocchi. Le modifiche a queste condizioni saranno datate e pubblicate qui.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="it-help">
+<h2>Assistenza</h2><p>Per ricevere aiuto scrivi all’editore. Indica la versione di iOS, il modello e, se necessario, la serie e il numero dell’episodio. Non inviare password, codici o link ai video.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Scrivi all’assistenza</a>
+<h3>Problemi di riproduzione o premi</h3><p>Verifica la connessione e riapri l’episodio. Se il fornitore lo blocca, scegline un altro. Se manca un premio, controlla le transazioni del portafoglio prima di riprovare e indica l’ora del problema. Non spendere altre monete per lo stesso episodio.</p>
+<h3>Segnala un problema</h3><p>Le segnalazioni salvate restano sul dispositivo. Per inviarne una, apri «Le mie segnalazioni» e condividila via e-mail con l’editore. Puoi anche segnalare pubblicità inadeguate, contenuti sensibili o una violazione dei diritti.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+</article>
+<article lang="de" dir="ltr" id="de"><nav>
+<a href="#de">Datenschutzerklärung</a>
+<a href="#de-terms">Nutzungsbedingungen</a>
+<a href="#de-help">Support</a>
+</nav>
+<section>
+<h1>Datenschutzerklärung</h1><p>DramaFlow funktioniert ohne Konto. Verantwortlich für die Datenverarbeitung ist Brahim EL-KARMOUCHI. Fragen und Anträge zum Datenschutz kannst du an die unten angegebene Adresse richten.</p>
+<h3>Auf diesem Gerät</h3><p>Dein Profil, Verlauf, deine Favoriten, letzten Suchanfragen, Meldungen und Belohnungen bleiben auf diesem Gerät. Unter Profil → Einstellungen entfernt „Wiedergabedaten löschen“ das lokale Profil und die Wiedergabedaten einschließlich Favoriten, Suchanfragen und Meldungen. Guthaben, Freischaltungen, Aufgaben und Downloads bleiben erhalten. Den Cache kannst du separat leeren. Beim Löschen der App wird ihr lokaler Speicher entfernt. Sicherungen und Schlüsselbundeinträge können erhalten bleiben.</p>
+<h3>Katalog und Wiedergabe</h3><p>Um deine Anfragen zu beantworten, verarbeitet Cloudflare Sprache, Suchbegriffe sowie Serien- und Folgenkennungen. Relevante Anfragen gehen für FreeReels und NetShort an Ezvid. Die Server für Bilder, Videos und Untertitel erhalten die Dateianfragen und deine IP-Adresse. Ohne Verbindung können Inhalte fehlen. Zum Schutz vor Missbrauch begrenzen wir Anfragen und prüfen die Integrität der App auf unterstützten Geräten mit Apple App Attest.</p>
+<h3>Werbung und Auswahl</h3><p>Diese Version verwendet Testanzeigen von Google AdMob. Je nach Region und Auswahl können Google und seine Partner IP-Adresse, ungefähren Standort, Kennungen, Anzeigeninteraktionen und Diagnosedaten verarbeiten, um Anzeigen bereitzustellen, zu messen und zu schützen. Tracking und Personalisierung setzen die jeweils erforderlichen Berechtigungen voraus. Im Google-Formular kannst du zustimmen, ablehnen oder deine Auswahl anpassen. Du kannst sie unter Datenschutzoptionen erneut prüfen, sofern verfügbar. Tracking verwaltest du in den iOS-Einstellungen unter Datenschutz &amp; Sicherheit → Tracking. Eine Ablehnung sperrt die App nicht.</p>
+<h3>Optionale Mitteilungen</h3><p>Tägliche Erinnerungen und Hinweise zum Weiterschauen sind lokal. Wenn du Push-Mitteilungen aktivierst, verarbeiten Apple und Firebase Cloud Messaging Token, eine Installationskennung, technische Daten und gewählte Themen, die Lieblingsserien enthalten können. Schalte sie unter Profil → Mitteilungen aus. Die Abmeldung löscht die Firebase-Kennung nicht sofort.</p>
+<h3>Speicherdauer und Anbieter</h3><p>Wir verarbeiten Daten, um gewünschte Dienste zu erbringen, sie im berechtigten Interesse zu schützen und deine Einwilligungsentscheidungen zu beachten. Support-E-Mails speichern wir nur so lange, wie es für die Bearbeitung und gesetzliche Pflichten nötig ist. GitHub Pages protokolliert IP-Adressen zum Schutz der Website. Anbieter haben eigene Speicherfristen und können Daten außerhalb deines Landes verarbeiten. Informationen zu Schutzmaßnahmen bei Übermittlungen erhältst du auf Anfrage.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>Deine Rechte</h3><p>Je nach geltendem Recht kannst du deine Einwilligung widerrufen, Auskunft, Berichtigung, Löschung, Einschränkung oder Datenübertragbarkeit verlangen, der Verarbeitung widersprechen und dich bei einer Datenschutzaufsicht beschweren. Eine nur auf deinem Telefon gespeicherte Mediathek können wir nicht wiederherstellen.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="de-terms">
+<h2>Nutzungsbedingungen</h2><p>DramaFlow richtet sich an Jugendliche und Erwachsene. Beachte die Altersbeschränkungen der einzelnen Titel. Minderjährige benötigen gegebenenfalls die Zustimmung ihrer gesetzlichen Vertretung. Diese Bedingungen ergänzen die geltende App-Lizenz. Deine gesetzlichen Rechte bleiben gewahrt.</p>
+<h3>Private Nutzung</h3><p>Sieh dir nur Inhalte an, auf die du zugreifen darfst, und nur für private Zwecke. Beachte die Rechte der Inhaber. Umgehe keine Sperren und kopiere, verbreite oder übertrage Videos nicht ohne Erlaubnis. Die Verfügbarkeit hängt von Titel, Land und Anbieter ab.</p>
+<h3>Folgen und Münzen</h3><p>Folgen 1 bis 5 sind kostenlos, wenn der Anbieter sie freigibt. Bestätige für jede weitere verfügbare Folge den Einsatz von 10 Münzen oder sieh dir ein von Google bestätigtes Video an. Ein Freischaltvideo gewährt die Folge ohne zusätzliche Münzen. Ein Belohnungsvideo bringt 5 Münzen. Bei Abbruch vor Bestätigung gibt es keine Belohnung. Münzen sind nicht übertragbar oder in Geld einlösbar.</p>
+<h3>Zugang und Änderungen</h3><p>Jede Freischaltung wird einmal auf diesem Gerät gespeichert und setzt die Verfügbarkeit des Inhalts voraus. Eine Zahlung hebt keine Anbietersperre auf. Beim Löschen der App oder Gerätewechsel können Münzen und Freischaltungen verloren gehen. Änderungen dieser Bedingungen werden hier mit Datum veröffentlicht.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="de-help">
+<h2>Support</h2><p>Schreibe dem Herausgeber per E-Mail. Gib iOS-Version, Gerätemodell und gegebenenfalls Serie und Folgennummer an. Sende keine Passwörter, Codes oder Videolinks.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">Support per E-Mail kontaktieren</a>
+<h3>Wiedergabe oder Belohnung</h3><p>Prüfe die Verbindung und öffne die Folge erneut. Wähle eine andere Folge, wenn der Anbieter sie sperrt. Bei fehlender Belohnung prüfe vor einem neuen Versuch die Buchungen in der Geldbörse und nenne die Uhrzeit des Problems. Gib für dieselbe Folge keine weiteren Münzen aus.</p>
+<h3>Problem melden</h3><p>Gespeicherte Meldungen bleiben auf dem Gerät. Öffne „Meine Meldungen“ und teile die Meldung per E-Mail mit dem Herausgeber. Du kannst auch unangemessene Werbung, sensible Inhalte oder eine Rechtsverletzung melden.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+</article>
+<article lang="ar" dir="rtl" id="ar"><nav>
+<a href="#ar">سياسة الخصوصية</a>
+<a href="#ar-terms">شروط الاستخدام</a>
+<a href="#ar-help">الدعم</a>
+</nav>
+<section>
+<h1>سياسة الخصوصية</h1><p>يعمل DramaFlow دون حساب. المسؤول عن معالجة البيانات هو Brahim EL-KARMOUCHI. يمكنك استخدام العنوان أدناه لأي سؤال أو طلب يتعلق ببياناتك.</p>
+<h3>على هذا الجهاز</h3><p>يبقى ملفك الشخصي وسجل المشاهدة والمفضلة وعمليات البحث الأخيرة والبلاغات والمكافآت على جهازك. من الملف الشخصي ثم الإعدادات، يزيل خيار «مسح بيانات المشاهدة» الملف المحلي وبيانات المشاهدة بما فيها المفضلة وعمليات البحث والبلاغات. تبقى المحفظة والحلقات المفتوحة والمهام والتنزيلات. يمكنك مسح ذاكرة التخزين المؤقت بشكل منفصل. يؤدي حذف التطبيق إلى إزالة مساحة تخزينه المحلية، وقد تبقى نسخ احتياطية وعناصر في سلسلة المفاتيح.</p>
+<h3>الفهرس والمشاهدة</h3><p>لتلبية طلباتك، تعالج Cloudflare اللغة وعمليات البحث ومعرّفات المسلسلات والحلقات. تُرسل الطلبات اللازمة إلى Ezvid لخدمتي FreeReels وNetShort. تتلقى خوادم الصور والفيديو والترجمة طلبات الملفات وعنوان IP الخاص بك. قد يتعذر عرض المحتوى دون اتصال. للحد من إساءة الاستخدام نقيّد عدد الطلبات ونستخدم Apple App Attest للتحقق من سلامة التطبيق على الأجهزة المتوافقة.</p>
+<h3>الإعلانات والاختيارات</h3><p>يستخدم هذا الإصدار إعلانات تجريبية من Google AdMob. حسب اختياراتك ومنطقتك، قد تعالج Google وشركاؤها عنوان IP والموقع التقريبي والمعرّفات والتفاعلات مع الإعلانات وبيانات التشخيص لعرض الإعلانات وقياس أدائها وحمايتها. يتطلب التتبع والتخصيص الأذونات اللازمة. عند ظهور نموذج Google يمكنك القبول أو الرفض أو تخصيص اختياراتك. راجع خيارات الخصوصية عند توفرها. يمكنك ضبط التتبع من إعدادات iOS ثم الخصوصية والأمان ثم التتبع. لا يمنعك الرفض من استخدام التطبيق.</p>
+<h3>الإشعارات الاختيارية</h3><p>تعمل تذكيرات المكافآت اليومية ومتابعة المشاهدة محليًا. عند تفعيل الإشعارات عن بُعد، تعالج Apple وFirebase Cloud Messaging رموز التسجيل ومعرّف التثبيت ومعلومات تقنية والمواضيع المختارة التي قد تشمل المسلسلات المفضلة. يمكنك إيقافها من الملف الشخصي ثم الإشعارات. إيقافها لا يحذف معرّف Firebase فورًا.</p>
+<h3>الاحتفاظ بالبيانات ومقدمو الخدمات</h3><p>نعالج البيانات لتقديم الخدمات المطلوبة وحمايتها استنادًا إلى مصلحتنا المشروعة واحترام اختيارات الموافقة. نحتفظ برسائل الدعم للمدة اللازمة لمعالجة الطلب والوفاء بالالتزامات القانونية. تسجل GitHub Pages عناوين IP لحماية الموقع. يطبق مقدمو الخدمات مدد احتفاظ خاصة بهم وقد يعالجون البيانات خارج بلدك. تواصل معنا لمعرفة ضمانات نقل البيانات المطبقة.</p>
+<nav dir="ltr"><a href="https://www.apple.com/legal/privacy/">Apple</a><a href="https://policies.google.com/technologies/partner-sites">Google</a><a href="https://firebase.google.com/support/privacy">Firebase</a><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a></nav>
+<h3>حقوقك</h3><p>بحسب القانون الساري، يمكنك سحب موافقتك وطلب الوصول إلى البيانات أو تصحيحها أو محوها أو تقييد معالجتها أو نقلها والاعتراض على المعالجة وتقديم شكوى إلى سلطة حماية البيانات. لا يمكننا استرجاع مكتبة مخزنة على هاتفك وحده.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="ar-terms">
+<h2>شروط الاستخدام</h2><p>يستهدف DramaFlow المراهقين والبالغين. احترم القيود العمرية لكل عمل. إذا كنت قاصرًا فاطلب موافقة ولي أمرك عند الحاجة. تكمّل هذه الشروط ترخيص التطبيق الساري وتحفظ حقوقك القانونية.</p>
+<h3>الاستخدام الشخصي</h3><p>شاهد فقط المحتوى المسموح لك بالوصول إليه وللاستخدام الخاص. احترم حقوق أصحاب المحتوى. لا تتجاوز القيود ولا تنسخ مقاطع الفيديو أو تعيد توزيعها أو تبثها دون إذن. يختلف توفر المحتوى حسب العمل والبلد ومقدم الخدمة.</p>
+<h3>الحلقات والعملات</h3><p>الحلقات من 1 إلى 5 مجانية إذا سمح بها المزوّد. لكل حلقة متاحة بعد ذلك، أكّد إنفاق 10 عملات أو شاهد فيديو تتحقق Google من اكتماله. يفتح فيديو الحلقة دون إضافة عملات، ويمنح فيديو المكافأة 5 عملات. لا تحصل على مكافأة عند الخروج قبل التحقق. لا يمكن نقل العملات أو استبدالها بأموال.</p>
+<h3>الوصول والتغييرات</h3><p>يُحفظ فتح كل حلقة مرة واحدة على هذا الجهاز ويظل مرتبطًا بتوفر المحتوى. الدفع لا يلغي حظر المزوّد. قد تفقد العملات والحلقات المفتوحة إذا حذفت التطبيق أو غيّرت الجهاز. سننشر هنا أي تغيير في الشروط مع تاريخه.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+<section id="ar-help">
+<h2>الدعم</h2><p>للحصول على المساعدة، راسل الناشر واذكر إصدار iOS وطراز الجهاز واسم المسلسل ورقم الحلقة عند الحاجة. لا ترسل كلمات مرور أو رموزًا أو روابط فيديو.</p>
+<a class="mailaction" href="mailto:brahim.elkarmouchi@gmail.com">مراسلة الدعم</a>
+<h3>مشكلة في المشاهدة أو المكافأة</h3><p>تحقق من الاتصال وأعد فتح الحلقة. إذا حظرها المزوّد فاختر حلقة أخرى. إذا غابت مكافأة، راجع معاملات المحفظة قبل إعادة المحاولة واذكر وقت المشكلة. لا تنفق عملات إضافية على الحلقة نفسها.</p>
+<h3>الإبلاغ عن مشكلة</h3><p>تبقى البلاغات المحفوظة على الجهاز. لإرسال بلاغ افتح «بلاغاتي» وشاركه بالبريد الإلكتروني مع الناشر. يمكنك أيضًا الإبلاغ عن إعلان غير مناسب أو محتوى حساس أو انتهاك للحقوق مع وصف المشكلة.</p>
+<address><bdi>Brahim EL-KARMOUCHI</bdi><br><a class="mail" href="mailto:brahim.elkarmouchi@gmail.com">brahim.elkarmouchi@gmail.com</a></address></section>
+</article>
+</main><footer>© 2026 DramaFlow · Brahim EL-KARMOUCHI</footer></div></body></html>
